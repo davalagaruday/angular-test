@@ -1,0 +1,45 @@
+<header class="site-header sticky-top bg-white">
+  <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" routerLink="/" fragment="home" (click)="closeMenu()">
+        <span class="brand-icon" aria-hidden="true">✚</span>
+        <span>
+          {{ hospitalName() }}
+          @if (tagline()) {
+            <small class="brand-tagline">{{ tagline() }}</small>
+          }
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        aria-controls="primary-nav"
+        [attr.aria-expanded]="menuOpen()"
+        aria-label="Toggle navigation"
+        (click)="toggleMenu()"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="primary-nav" class="collapse navbar-collapse" [class.show]="menuOpen()">
+        <ul class="navbar-nav ms-auto">
+          @for (link of navLinks; track link.fragment) {
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                routerLink="/"
+                [fragment]="link.fragment"
+                [class.active]="activeSection() === link.fragment"
+                [attr.aria-current]="activeSection() === link.fragment ? 'true' : null"
+                (click)="closeMenu()"
+              >
+                {{ link.label }}
+              </a>
+            </li>
+          }
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

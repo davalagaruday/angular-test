@@ -1,0 +1,26 @@
+<section id="doctors" class="page-section" aria-labelledby="doctors-title">
+  <div class="container">
+    <header class="section-head">
+      <span class="eyebrow">Our Doctors</span>
+      <h2 id="doctors-title" class="section-title">Meet Our ENT Specialists</h2>
+      <p class="text-muted-ent">Experienced, caring professionals dedicated to your health.</p>
+    </header>
+
+    <div class="row g-4">
+      @for (doctor of doctorCards(); track doctor.id) {
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="ent-card doctor-card h-100 text-center">
+            <div class="doctor-avatar" aria-hidden="true">{{ doctor.initials }}</div>
+            <div class="doctor-body">
+              <h3 class="h5 mb-1">{{ doctor.name }}</h3>
+              <p class="doctor-specialization">{{ doctor.specialization }}</p>
+              <span class="badge rounded-pill experience-badge">
+                {{ doctor.experienceYears }}+ Years Experience
+              </span>
+            </div>
+          </article>
+        </div>
+      }
+    </div>
+  </div>
+</section>

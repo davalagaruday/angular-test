@@ -1,0 +1,115 @@
+// Global theme: Bootstrap 5 (subset) plus the blue & white medical theme tokens.
+@import 'styles/bootstrap';
+
+:root {
+  --ent-primary: #0b5ed7;
+  --ent-primary-dark: #084298;
+  --ent-primary-light: #e7f0ff;
+  --ent-navy: #0a2540;
+  --ent-text: #1f2d3d;
+  --ent-muted: #5b6b7f;
+  --ent-bg-alt: #f5f9ff;
+  --ent-radius: 14px;
+  --ent-shadow: 0 8px 24px rgb(11 94 215 / 10%);
+  --ent-shadow-hover: 0 14px 32px rgb(11 94 215 / 18%);
+
+  --bs-body-color: var(--ent-text);
+  --bs-body-font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  line-height: 1.6;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--ent-primary);
+  --bs-btn-border-color: var(--ent-primary);
+  --bs-btn-hover-bg: var(--ent-primary-dark);
+  --bs-btn-hover-border-color: var(--ent-primary-dark);
+  --bs-btn-active-bg: var(--ent-primary-dark);
+  --bs-btn-active-border-color: var(--ent-primary-dark);
+
+  box-shadow: 0 6px 18px rgb(11 94 215 / 35%);
+  transition: transform 0.2s, background-color 0.2s;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+// Section layout
+.page-section {
+  padding: 5rem 0;
+}
+
+.section-alt {
+  background: var(--ent-bg-alt);
+}
+
+.section-head {
+  max-width: 640px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--ent-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 3.5vw, 2rem);
+  font-weight: 700;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.text-muted-ent {
+  color: var(--ent-muted);
+  text-decoration: none;
+}
+
+// Cards
+.ent-card {
+  padding: 1.9rem;
+  border-top: 4px solid transparent;
+  border-radius: var(--ent-radius);
+  background: #fff;
+  box-shadow: var(--ent-shadow);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+
+  &:hover {
+    transform: translateY(-6px);
+    border-top-color: var(--ent-primary);
+    box-shadow: var(--ent-shadow-hover);
+  }
+}
+
+.card-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 1.1rem;
+  border-radius: 12px;
+  background: var(--ent-primary-light);
+  font-size: 1.7rem;
+}
+
+@media (max-width: 575.98px) {
+  .page-section {
+    padding: 3.75rem 0;
+  }
+}

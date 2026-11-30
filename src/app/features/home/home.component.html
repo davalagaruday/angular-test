@@ -1,0 +1,17 @@
+@if (data(); as hospital) {
+  <app-hero-section [content]="hospital.hero" />
+  <app-about-section [content]="hospital.about" />
+  <app-services-section [services]="hospital.services" />
+  <app-doctors-section [doctors]="hospital.doctors" />
+  <app-contact-section [contact]="hospital.contact" />
+} @else if (hasError()) {
+  <div class="container py-5 text-center" role="alert">
+    <h1 class="h4">We're sorry, something went wrong.</h1>
+    <p class="text-muted">Please refresh the page or try again later.</p>
+  </div>
+} @else {
+  <div class="container py-5 text-center" role="status">
+    <div class="spinner-border text-primary" aria-hidden="true"></div>
+    <span class="visually-hidden">Loading…</span>
+  </div>
+}

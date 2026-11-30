@@ -1,0 +1,24 @@
+<section id="services" class="page-section section-alt" aria-labelledby="services-title">
+  <div class="container">
+    <header class="section-head">
+      <span class="eyebrow">Our Services</span>
+      <h2 id="services-title" class="section-title">Comprehensive ENT Treatments</h2>
+      <p class="text-muted-ent">
+        From routine check-ups to advanced procedures, we cover every aspect of ear, nose and
+        throat health.
+      </p>
+    </header>
+
+    <div class="row g-4">
+      @for (service of services(); track service.id) {
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="ent-card h-100">
+            <div class="card-icon" aria-hidden="true">{{ service.icon }}</div>
+            <h3 class="h5">{{ service.name }}</h3>
+            <p class="text-muted-ent mb-0">{{ service.description }}</p>
+          </article>
+        </div>
+      }
+    </div>
+  </div>
+</section>

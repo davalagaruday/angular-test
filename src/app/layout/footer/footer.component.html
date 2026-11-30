@@ -1,0 +1,43 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-lg-5">
+        <h2 class="footer-heading">{{ hospitalName() }}</h2>
+        <p>
+          Specialized ear, nose and throat care with modern facilities and expert specialists,
+          trusted by patients for over a decade.
+        </p>
+      </div>
+
+      <nav class="col-12 col-sm-6 col-lg-3" aria-label="Footer quick links">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="list-unstyled">
+          @for (link of navLinks; track link.fragment) {
+            <li><a routerLink="/" [fragment]="link.fragment">{{ link.label }}</a></li>
+          }
+        </ul>
+      </nav>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <h2 class="footer-heading">Contact</h2>
+        @if (contact(); as info) {
+          <ul class="list-unstyled">
+            <li><span aria-hidden="true">📍</span> {{ info.address }}</li>
+            <li>
+              <span aria-hidden="true">📞</span>
+              <a [href]="'tel:' + info.phone">{{ info.phone }}</a>
+            </li>
+            <li>
+              <span aria-hidden="true">✉️</span>
+              <a [href]="'mailto:' + info.email">{{ info.email }}</a>
+            </li>
+          </ul>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">© {{ currentYear }} {{ hospitalName() }}. All rights reserved.</div>
+  </div>
+</footer>

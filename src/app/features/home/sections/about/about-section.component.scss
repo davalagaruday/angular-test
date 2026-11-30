@@ -1,0 +1,39 @@
+.about-img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--ent-radius);
+  box-shadow: var(--ent-shadow);
+}
+
+.feature-list li {
+  position: relative;
+  padding-left: 1.75rem;
+  margin-bottom: 0.6rem;
+
+  &::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: var(--ent-primary);
+    font-weight: 700;
+  }
+}
+
+.stat {
+  height: 100%;
+  padding: 1.1rem;
+  border-radius: var(--ent-radius);
+  background: var(--ent-primary-light);
+  text-align: center;
+
+  strong {
+    display: block;
+    font-size: 1.6rem;
+    color: var(--ent-primary);
+  }
+
+  span {
+    font-size: 0.9rem;
+    color: var(--ent-muted);
+  }
+}

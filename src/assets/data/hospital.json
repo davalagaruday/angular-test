@@ -1,0 +1,96 @@
+{
+  "name": "Arvind ENT Hospitals",
+  "tagline": "Ear · Nose · Throat",
+  "hero": {
+    "title": "Specialized ENT Care You Can Trust",
+    "subtitle": "Advanced diagnosis and compassionate treatment for ear, nose and throat conditions, delivered by experienced specialists using modern technology.",
+    "highlightsTitle": "Why Choose Us",
+    "highlights": [
+      "10+ years of trusted ENT care",
+      "Board-certified ENT specialists",
+      "Modern endoscopy & audiology lab",
+      "Patient-first, affordable treatment"
+    ]
+  },
+  "about": {
+    "title": "Caring for Your Ears, Nose & Throat Since 2014",
+    "description": "Arvind ENT Hospitals is a dedicated ENT centre offering comprehensive diagnosis and treatment for patients of all ages. Our team combines clinical expertise with modern technology to deliver safe, effective and compassionate care.",
+    "features": [
+      "Expert ENT specialists with decades of combined experience",
+      "Modern diagnostic, endoscopy and surgical facilities",
+      "Personalised, patient-centred treatment plans"
+    ],
+    "stats": [
+      { "value": "10+", "label": "Years of Experience" },
+      { "value": "15+", "label": "Expert ENT Specialists" },
+      { "value": "25k+", "label": "Happy Patients" }
+    ]
+  },
+  "services": [
+    {
+      "id": "ear",
+      "icon": "👂",
+      "name": "Ear Treatment",
+      "description": "Diagnosis and treatment of ear infections, wax removal, tinnitus and ear surgeries."
+    },
+    {
+      "id": "nose",
+      "icon": "👃",
+      "name": "Nose Treatment",
+      "description": "Care for sinusitis, nasal blockage, deviated septum and nasal polyps."
+    },
+    {
+      "id": "throat",
+      "icon": "🗣️",
+      "name": "Throat Treatment",
+      "description": "Treatment for tonsillitis, voice disorders, swallowing issues and throat infections."
+    },
+    {
+      "id": "hearing",
+      "icon": "🎧",
+      "name": "Hearing Tests",
+      "description": "Audiometry and hearing assessments with hearing-aid guidance and fitting."
+    },
+    {
+      "id": "allergy",
+      "icon": "🌿",
+      "name": "Allergy Care",
+      "description": "Allergy testing and long-term management of allergic rhinitis and related conditions."
+    },
+    {
+      "id": "endoscopy",
+      "icon": "🔬",
+      "name": "Endoscopy",
+      "description": "Advanced nasal and laryngeal endoscopy for precise, minimally invasive diagnosis."
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Arvind Kumar",
+      "specialization": "Senior ENT Surgeon",
+      "experienceYears": 18
+    },
+    {
+      "id": 2,
+      "name": "Dr. Priya Sharma",
+      "specialization": "Otologist & Audiology",
+      "experienceYears": 12
+    },
+    {
+      "id": 3,
+      "name": "Dr. Rahul Mehta",
+      "specialization": "Rhinology & Allergy",
+      "experienceYears": 10
+    }
+  ],
+  "contact": {
+    "address": "123 Health Avenue, Banjara Hills, Hyderabad, Telangana 500034",
+    "phone": "+91 98765 43210",
+    "email": "info@arvindenthospitals.com",
+    "workingHours": [
+      { "days": "Mon – Sat", "time": "9:00 AM – 8:00 PM" },
+      { "days": "Sunday", "time": "10:00 AM – 2:00 PM" }
+    ]
+  }
+}

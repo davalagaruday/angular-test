@@ -1,0 +1,31 @@
+.doctor-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.doctor-avatar {
+  display: grid;
+  place-items: center;
+  height: 200px;
+  background: linear-gradient(135deg, var(--ent-primary), var(--ent-primary-dark));
+  color: #fff;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.doctor-body {
+  padding: 1.5rem;
+}
+
+.doctor-specialization {
+  color: var(--ent-primary);
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.experience-badge {
+  padding: 0.45rem 0.9rem;
+  background: var(--ent-primary-light);
+  color: var(--ent-primary-dark);
+  font-size: 0.85rem;
+}

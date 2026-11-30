@@ -1,0 +1,38 @@
+<section id="about" class="page-section" aria-labelledby="about-title">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <img
+          class="about-img img-fluid"
+          ngSrc="assets/images/about.jpg"
+          width="900"
+          height="700"
+          alt="Doctor consulting a patient at Arvind ENT Hospitals"
+        />
+      </div>
+
+      <div class="col-lg-6">
+        <span class="eyebrow">About Us</span>
+        <h2 id="about-title" class="section-title">{{ content().title }}</h2>
+        <p class="text-muted-ent">{{ content().description }}</p>
+
+        <ul class="feature-list list-unstyled">
+          @for (feature of content().features; track feature) {
+            <li>{{ feature }}</li>
+          }
+        </ul>
+
+        <div class="row g-3">
+          @for (stat of content().stats; track stat.label) {
+            <div class="col-12 col-sm-4">
+              <div class="stat">
+                <strong>{{ stat.value }}</strong>
+                <span>{{ stat.label }}</span>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
